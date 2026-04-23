@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Custom AI that answers calls, replies to texts, books appointments, and captures leads. Built specifically for your business.">
+    <title>Korvall | Custom AI Solutions Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <header id="top-nav" aria-label="Primary">
+        <a class="nav-brand" href="#hero">
+            <img src="https://korvall.com/assets/crow.svg" class="nav-crow" alt="" draggable="false">
+            <span class="nav-brand-name">Korvall</span>
+            <span class="nav-brand-sep">|</span>
+            <span class="nav-descriptor">Custom AI Solutions</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Section links">
+            <a href="#who-we-build-for">Industries</a>
+            <a href="#showcase">Proof</a>
+            <a href="#what-we-do">Services</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+    </header>
+
+    <section id="hero">
+
+        <div id="hero-crow-wrap" aria-hidden="true">
+            <img src="https://korvall.com/assets/crow.svg" id="hero-crow" alt="" draggable="false">
+        </div>
+
+        <div id="headline">
+            <p id="tagline">You can't be everywhere all the time</p>
+            <h1>But your business can</h1>
+        </div>
+
+        <div id="hero-content">
+
+            <div id="chat-area">
+                <div id="chat-container">
+                    <div id="chat-messages"></div>
+                    <div id="chat-input-row">
+                        <textarea
+                            id="chat-input"
+                            placeholder="Type here to get started..."
+                            autocomplete="off"
+                            rows="1"
+                            disabled
+                        ></textarea>
+                        <button id="send-btn" disabled>&#8594;</button>
+                    </div>
+                </div>
+
+                <p class="chat-below-hint">Don't feel like chatting with a bot?</p>
+                <a href="#who-we-build-for" class="chat-scroll-nudge">↓ &nbsp;Find out more</a>
+            </div>
+
+            <div id="panel" aria-live="polite" aria-label="Business insights">
+                <div id="panel-header">
+                    <span id="panel-label">What I found</span>
+                    <button id="panel-close" aria-label="Close panel">&#x2715;</button>
+                </div>
+                <p id="panel-headline"></p>
+                <div id="panel-stats"></div>
+                <p id="panel-insight"></p>
+                <p id="panel-searched"></p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="who-we-build-for">
+        <h2>Good at your craft<br>Too busy to catch every customer</h2>
+
+        <div class="industry-grid">
+
+            <div class="industry-card" style="--card-img: url('https://korvall.com/assets/cards/trades.jpg')">
+                <div class="industry-overlay"></div>
+                <div class="industry-content">
+                    <h3 class="industry-title">Contractors</h3>
+                    <p class="industry-desc">On a job site when the phone rings.<br>That customer isn't waiting around.</p>
+                </div>
+            </div>
+
+            <div class="industry-card" style="--card-img: url('https://korvall.com/assets/cards/restaurant.jpg')">
+                <div class="industry-overlay"></div>
+                <div class="industry-content">
+                    <h3 class="industry-title">Restaurants &amp; Food</h3>
+                    <p class="industry-desc">Too many calls, not enough hands.<br>Your AI handles the overflow.</p>
+                </div>
+            </div>
+
+            <div class="industry-card" style="--card-img: url('https://korvall.com/assets/cards/tattoo.jpg')">
+                <div class="industry-overlay"></div>
+                <div class="industry-content">
+                    <h3 class="industry-title">Tattoo Shops</h3>
+                    <p class="industry-desc">Mid-session when a new client messages.<br>They wait hours, sometimes they don't wait at all.</p>
+                </div>
+            </div>
+
+            <div class="industry-card" style="--card-img: url('https://korvall.com/assets/cards/salon.jpg'); background-position: center center">
+                <div class="industry-overlay"></div>
+                <div class="industry-content">
+                    <h3 class="industry-title">Salons &amp; Barbers</h3>
+                    <p class="industry-desc">Scissors in hand, phone going off.<br>Your AI books them while you finish the cut.</p>
+                </div>
+            </div>
+
+            <div class="industry-card" style="--card-img: url('https://korvall.com/assets/cards/online.jpg')">
+                <div class="industry-overlay"></div>
+                <div class="industry-content">
+                    <h3 class="industry-title">Online Business</h3>
+                    <p class="industry-desc">Running everything solo.<br>Inquiries pile up, response time suffers, customers go cold.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="industry-note">We make sure nothing slips through. Calls, texts, messages, whatever you need.</p>
+    </section>
+
+    <section id="showcase">
+        <h2>Watch It in Action</h2>
+
+        <div class="demo-stack">
+
+            <div class="demo-card">
+                <div class="demo-video-wrap">
+                    <video
+                        class="demo-video"
+                        src="https://korvall.com/media/tattoo_demo.mp4"
+                        autoplay muted loop playsinline
+                        disablepictureinpicture
+                        controlslist="nodownload nofullscreen"
+                        aria-label="Tattoo shop AI receptionist demo"
+                    ></video>
+                    <div class="demo-video-overlay" aria-hidden="true"></div>
+                    <button class="demo-expand-btn" data-src="https://korvall.com/media/tattoo_demo.mp4" aria-label="Watch full demo">
+                        <span class="demo-expand-icon">&#9654;</span>
+                        <span class="demo-play-label">Watch Demo</span>
+                    </button>
+                </div>
+                <div class="demo-info">
+                    <span class="demo-label">Service Business</span>
+                    <h3>Tattoo Shop Intake</h3>
+                    <p>A new client reaches out. Gets matched to the right artist, shown their work, and the artist gets a full brief. Shop stays focused. Nobody gets interrupted.</p>
+                    <div class="demo-stack-tags">Claude &middot; Telegram &middot; SMS</div>
+                </div>
+            </div>
+
+            <div class="demo-card">
+                <div class="demo-video-wrap">
+                    <video
+                        class="demo-video"
+                        src="https://korvall.com/media/pizza_demo.mp4"
+                        poster="https://korvall.com/assets/cards/pizza_poster.jpg"
+                        playsinline
+                        disablepictureinpicture
+                        controlslist="nodownload nofullscreen"
+                        aria-label="Pizza Prince voice AI receptionist demo"
+                    ></video>
+                    <div class="demo-video-overlay" aria-hidden="true"></div>
+                    <button class="demo-expand-btn" data-src="https://korvall.com/media/pizza_demo.mp4" aria-label="Listen to Pizza Prince demo">
+                        <span class="demo-expand-icon">&#9654;</span>
+                        <span class="demo-play-label">Listen to Demo</span>
+                    </button>
+                </div>
+                <div class="demo-info">
+                    <span class="demo-label">Food Service</span>
+                    <h3>Pizza Prince</h3>
+                    <p>Listen to a customer call. Orders taken, substitutions handled, upsells made, ticket fired to the kitchen. Nobody on staff picks up the phone.</p>
+                    <div class="demo-stack-tags">Gemini &middot; Retell &middot; Twilio</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="what-we-do">
+        <h2>What We Build</h2>
+        <p class="section-sub">Custom AI that works where you work. Voice, text, messaging, automation, whatever fits your business</p>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <div class="service-icon-wrap">
+                    <img src="https://korvall.com/assets/icons/missed_call.png" alt="" class="service-icon-img" draggable="false">
+                </div>
+                <h3>Missed Call Recovery</h3>
+                <p class="service-short">Every missed call is a loss. Your AI agent turns it into a booking.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon-wrap">
+                    <img src="https://korvall.com/assets/icons/message_ai.png" alt="" class="service-icon-img" draggable="false">
+                </div>
+                <h3>Message AI Receptionist</h3>
+                <p class="service-short">Texts, DMs, web inquiries. Answered instantly, around the clock.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon-wrap">
+                    <img src="https://korvall.com/assets/icons/voice_ai.png" alt="" class="service-icon-img" draggable="false">
+                </div>
+                <h3>Voice AI Receptionist</h3>
+                <p class="service-short">Answers every call at once. No hold music, no voicemail, no days off.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon-wrap">
+                    <img src="https://korvall.com/assets/icons/back_office.png" alt="" class="service-icon-img" draggable="false">
+                </div>
+                <h3>Back Office Automation</h3>
+                <p class="service-short">Invoices, reports, expenses. Runs quietly in the background so you don't have to.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon-wrap">
+                    <img src="https://korvall.com/assets/icons/outbound_ai.png" alt="" class="service-icon-img" draggable="false">
+                </div>
+                <h3>Outbound AI</h3>
+                <p class="service-short">Follows up with leads, reactivates old customers, keeps relationships alive automatically.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon-wrap">
+                    <img src="https://korvall.com/assets/icons/custom_automation.png" alt="" class="service-icon-img" draggable="false">
+                </div>
+                <h3>Custom Automation</h3>
+                <p class="service-short">Costing you time or money? We can find a way to automate it.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="pull-quote-wrap">
+        <p class="pull-quote">It never has a bad day. Never loses its cool with a difficult customer. Never forgets what your business does, what you charge, or how you like things handled. You set it up once and it just knows.</p>
+    </div>
+
+    <section id="pricing">
+        <h2>Transparent Pricing</h2>
+        <p class="section-sub">Custom-built for your business. You own what we build. No surprises.</p>
+
+        <div class="pricing-trust">
+            <div class="pricing-trust-item">
+                <span class="pricing-trust-check">&#10003;</span>
+                <div>
+                    <strong>You own everything</strong>
+                    <p>The code, the bot, the setup. All yours. We build it, you keep it forever.</p>
+                </div>
+            </div>
+            <div class="pricing-trust-item">
+                <span class="pricing-trust-check">&#10003;</span>
+                <div>
+                    <strong>No contracts</strong>
+                    <p>No long-term commitments. It works, you pay. Done.</p>
+                </div>
+            </div>
+            <div class="pricing-trust-item">
+                <span class="pricing-trust-check">&#10003;</span>
+                <div>
+                    <strong>Platform costs are yours directly</strong>
+                    <p>Twilio, ElevenLabs, Cal.com. You pay them directly, not us. We don't mark up your bills.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="pricing-product">
+            <div class="pricing-base">
+                <div class="pricing-base-header">
+                    <span class="pricing-product-label">Missed Call Recovery</span>
+                    <div class="pricing-amount">
+                        <span class="pricing-price">$249</span>
+                        <span class="pricing-price-note">one-time build fee</span>
+                    </div>
+                </div>
+                <ul class="pricing-includes">
+                    <li>Twilio number setup and configuration</li>
+                    <li>AI handles the full SMS conversation 24/7</li>
+                    <li>Telegram notifications so you see every lead</li>
+                    <li>Personality tuned to your business and tone</li>
+                    <li>First 30 days covered. Bugs fixed, prompts tuned, no charge</li>
+                </ul>
+            </div>
+            <div class="pricing-addons">
+                <p class="pricing-addons-label">Add what you need. Skip what you don't.</p>
+                <div class="addon-grid">
+                    <div class="addon-item"><span class="addon-name">Booking integration</span><span class="addon-price">+ $150</span></div>
+                    <div class="addon-item"><span class="addon-name">SMS owner notifications</span><span class="addon-price">+ $75</span></div>
+                    <div class="addon-item"><span class="addon-name">Urgency &amp; lead scoring</span><span class="addon-price">+ $100</span></div>
+                    <div class="addon-item"><span class="addon-name">Quote generation</span><span class="addon-price">+ $150</span></div>
+                    <div class="addon-item"><span class="addon-name">Multiple lines</span><span class="addon-price">+ $75</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="pricing-product">
+            <div class="pricing-base">
+                <div class="pricing-base-header">
+                    <span class="pricing-product-label">Message AI Receptionist</span>
+                    <div class="pricing-amount">
+                        <span class="pricing-price">$800</span>
+                        <span class="pricing-price-note">one-time build fee</span>
+                    </div>
+                </div>
+                <ul class="pricing-includes">
+                    <li>AI handles inbound texts and web inquiries 24/7</li>
+                    <li>Qualifies leads, answers questions, captures contact info</li>
+                    <li>Telegram notifications with conversation summaries</li>
+                    <li>Personality tuned to your business and tone</li>
+                    <li>First 30 days covered. Bugs fixed, prompts tuned, no charge</li>
+                </ul>
+            </div>
+            <div class="pricing-addons">
+                <p class="pricing-addons-label">Add what you need. Skip what you don't.</p>
+                <div class="addon-grid">
+                    <div class="addon-item"><span class="addon-name">Booking integration</span><span class="addon-price">+ $150</span></div>
+                    <div class="addon-item"><span class="addon-name">WhatsApp channel</span><span class="addon-price">+ $100</span></div>
+                    <div class="addon-item"><span class="addon-name">Instagram DMs</span><span class="addon-price">+ $100</span></div>
+                    <div class="addon-item"><span class="addon-name">Urgency &amp; lead scoring</span><span class="addon-price">+ $100</span></div>
+                    <div class="addon-item"><span class="addon-name">Quote generation</span><span class="addon-price">+ $150</span></div>
+                    <div class="addon-item"><span class="addon-name">Multiple team notifications</span><span class="addon-price">+ $75</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="pricing-product">
+            <div class="pricing-base">
+                <div class="pricing-base-header">
+                    <span class="pricing-product-label">Voice AI Receptionist</span>
+                    <div class="pricing-amount">
+                        <span class="pricing-price">$1,500</span>
+                        <span class="pricing-price-note">one-time build fee</span>
+                    </div>
+                </div>
+                <ul class="pricing-includes">
+                    <li>AI answers every call instantly, in your business's voice</li>
+                    <li>Handles questions, qualifies callers, takes messages</li>
+                    <li>Telegram notification with call summary after each conversation</li>
+                    <li>Voice and personality tuned to your business</li>
+                    <li>First 30 days covered. Bugs fixed, prompts tuned, no charge</li>
+                    <li class="pricing-includes-note">Platform costs: Twilio + ElevenLabs billed per minute, varies by call volume</li>
+                </ul>
+            </div>
+            <div class="pricing-addons">
+                <p class="pricing-addons-label">Add what you need. Skip what you don't.</p>
+                <div class="addon-grid">
+                    <div class="addon-item"><span class="addon-name">Booking integration</span><span class="addon-price">+ $150</span></div>
+                    <div class="addon-item"><span class="addon-name">Custom voice persona</span><span class="addon-price">+ $200</span></div>
+                    <div class="addon-item"><span class="addon-name">Multiple lines</span><span class="addon-price">+ $150</span></div>
+                    <div class="addon-item"><span class="addon-name">After-hours mode</span><span class="addon-price">+ $100</span></div>
+                    <div class="addon-item"><span class="addon-name">SMS follow-up after call</span><span class="addon-price">+ $100</span></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="pricing-custom">
+            <div class="pricing-custom-inner">
+                <span class="pricing-product-label">Custom Automation</span>
+                <h3>Something specific costing you time or money?</h3>
+                <p>If it's repetitive, manual, or falling through the cracks, there's probably a way to automate it. Scoping is free. We'll tell you exactly what it would take.</p>
+            </div>
+        </div>
+
+        <div class="pricing-retainer">
+            <h3>Stay covered after launch</h3>
+            <p class="pricing-retainer-sub">Optional. Cancel anytime. AI moves fast. Models update, APIs change, prompts drift. The retainer keeps your build sharp without you having to think about it.</p>
+            <div class="retainer-grid">
+                <div class="retainer-card">
+                    <span class="retainer-name">Self-Managed</span>
+                    <div class="retainer-price-wrap">
+                        <span class="retainer-price">$99</span>
+                        <span class="retainer-per">/mo</span>
+                    </div>
+                    <ul class="retainer-list">
+                        <li>Monthly performance review</li>
+                        <li>Prompt tuning as AI evolves</li>
+                        <li>Priority support when things break</li>
+                        <li>You pay platform bills directly</li>
+                    </ul>
+                </div>
+                <div class="retainer-card retainer-featured">
+                    <span class="retainer-name">Fully Managed</span>
+                    <div class="retainer-price-wrap">
+                        <span class="retainer-price">$149</span>
+                        <span class="retainer-per">/mo</span>
+                    </div>
+                    <ul class="retainer-list">
+                        <li>Everything in Self-Managed</li>
+                        <li>I handle all platform billing</li>
+                        <li>One invoice. Nothing else to think about.</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="retainer-no-contract">No retainer? Your build still works. Support is available when you need it, billed hourly.</p>
+        </div>
+    </section>
+
+    <section id="faq">
+        <h2>Q&amp;A</h2>
+        <div class="faq-list">
+
+            <div class="faq-item open">
+                <button class="faq-question" aria-expanded="true">
+                    How is this different from a chatbot I can get for $20 a month?
+                    <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-answer">
+                    <p>A $20 chatbot answers questions. What we build actually does things. It answers calls, replies to texts, books appointments, captures leads, notifies you, and keeps running when something breaks. It's wired into your real systems and built specifically around how your business works. There's no template for that</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Will my customers know they're talking to AI?
+                    <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-answer">
+                    <p>That's your call. Some clients are fully upfront about it, others just want it to handle things quietly in the background. We build it however fits your business and your customers</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Do I need to be technical to use this?
+                    <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-answer">
+                    <p>No. You tell us what's costing you time or customers and we take it from there. We'll walk you through it before it goes live, ask the right questions, and make sure it sounds and feels like your business. You're involved but you're not doing the work</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    Is there a contract?
+                    <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-answer">
+                    <p>No contracts. We build it, make sure it's running right, and then it's yours. The code, the setup, everything. If you want ongoing support, the retainer covers monthly monitoring and tuning for $99 a month. If not, you're free to do whatever you want with it. Need help down the road? We're here, billed by the hour</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    What if something goes wrong?
+                    <span class="faq-icon" aria-hidden="true"></span>
+                </button>
+                <div class="faq-answer">
+                    <p>Depends what went wrong. If it's a platform outage we build redundancy in from the start. Backup models, fallback handling, so it keeps running. If it's the AI drifting or edge cases showing up, that's what the first month is for. I'm checking it daily at launch, doing weekly reviews with you, tuning as we learn how your customers actually use it. After that it tapers into monthly monitoring. If you're on the retainer that's all covered. If not, we handle it when it comes up</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="cta">
+        <h2>Let's build yours.</h2>
+        <p>Send me a message on Upwork and we'll figure out exactly what would work for your business and what it would cost</p>
+        <a href="https://www.upwork.com/freelancers/korykarp" class="btn-primary" target="_blank" rel="noopener">Message Me on Upwork</a>
+    </section>
+
+    <div id="demo-lightbox" role="dialog" aria-modal="true" aria-label="Demo video" hidden>
+        <div id="lightbox-backdrop"></div>
+        <div id="lightbox-inner">
+            <button id="lightbox-close" aria-label="Close">&times;</button>
+            <video
+                id="lightbox-video"
+                controls
+                playsinline
+                disablepictureinpicture
+                controlslist="nodownload"
+            ></video>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+                <span class="nav-brand-name">Korvall</span>
+                <p>Custom AI solutions for local business. Built for you, not someone else.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul>
+                    <li><a href="#who-we-build-for">Industries</a></li>
+                    <li><a href="#showcase">Proof</a></li>
+                    <li><a href="#what-we-do">Services</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>&copy; 2026 Korvall. All rights reserved.</span>
+        </div>
+    </footer>
+
+    <script src="/js/main.js" type="module"></script>
+
+</body>
+</html>
